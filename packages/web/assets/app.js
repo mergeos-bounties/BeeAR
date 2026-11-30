@@ -186,7 +186,8 @@ function applyLang() {
   document.getElementById("btn-compare").textContent = t("compare");
   document.getElementById("btn-snap").textContent = t("snap");
   document.getElementById("btn-gallery").textContent = t("gallery");
-  document.getElementById("btn-lang").textContent = lang === "en" ? "VI" : "EN";
+  const btnLang = document.getElementById("btn-lang");
+  if (btnLang) btnLang.textContent = lang === "en" ? "VI" : "EN";
   document.getElementById("consent-title").textContent = t("consentTitle");
   document.getElementById("consent-body").textContent = t("consentBody");
   document.getElementById("consent-ok").textContent = t("consentOk");
